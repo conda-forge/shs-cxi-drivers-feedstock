@@ -1,6 +1,6 @@
 context:
   name: shs-cxi-drivers
-  version: "14.0.1"
+  version: "15.0.0"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/HewlettPackard/shs-cxi-driver/archive/refs/tags/release/shs-${{ version }}.tar.gz
-  sha256: 3f197a1ab91156af0b71ddd9fbfadf9cff96092e046973c535a6a358d49cfa7e
+  sha256: 381b6f582a5b259025f50ea9fb33cad66b19cc2cf309862b9bed3256aea1f023
 
 build:
   number: 0
